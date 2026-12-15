@@ -1,0 +1,19 @@
+[project]
+name = "lesson3"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Songsiyao", email = "s2622073@stu.musashino-u.ac.jp" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "flet>=1.1.4",
+]
+
+[project.scripts]
+lesson3 = "lesson3:main"
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
