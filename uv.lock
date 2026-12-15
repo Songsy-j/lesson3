@@ -91,10 +91,14 @@ version = "0.1.0"
 source = { editable = "." }
 dependencies = [
     { name = "flet" },
+    { name = "httpx" },
 ]
 
 [package.metadata]
-requires-dist = [{ name = "flet", specifier = ">=1.1.4" }]
+requires-dist = [
+    { name = "flet", specifier = ">=1.1.4" },
+    { name = "httpx", specifier = ">=0.29.0" },
+]
 
 [[package]]
 name = "msgpack"
